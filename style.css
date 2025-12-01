@@ -1,0 +1,533 @@
+/* --- VARIABEL TEMA HIJAU METALIK --- */
+:root {
+    --primary-green: #008080;    /* Teal Gelap (Warna Utama) */
+    --secondary-green: #3CB371;  /* Hijau Medium (Highlight/Tombol) */
+    --metallic-gray: #B0C4DE;    /* Abu-abu Kebiruan (Teks Judul/Aksen) */
+    --dark-bg: #212121;          /* Latar Belakang Utama (Gelap Metalik) */
+    --box-bg: #2f2f2f;           /* Latar Belakang Kotak Konten */
+    --text-light: #f0f0f0;       /* Teks Utama */
+    --text-muted: #aaaaaa;       /* Teks Sekunder */
+    --border-radius: 12px;
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.5); /* Bayangan */
+}
+
+/* RESET DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #121212; /* Sangat gelap di luar wrapper */
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: rgba(33, 33, 33, 0.95);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--primary-green);
+    backdrop-filter: blur(5px);
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--secondary-green);
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--secondary-green);
+}
+
+/* HERO SECTION */
+.hero-section {
+    position: relative;
+    text-align: center;
+    padding: 100px 20px 60px;
+    background-color: var(--dark-bg);
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle at center, #2c3e50 0%, var(--dark-bg) 70%);
+    opacity: 0.5;
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 4px solid var(--secondary-green);
+    box-shadow: 0 0 20px rgba(60, 179, 113, 0.3);
+    margin-bottom: 20px;
+}
+
+.hero-section h1 {
+    font-size: 2.5rem;
+    color: var(--metallic-gray);
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    color: var(--secondary-green);
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.intro-text {
+    font-size: 1rem;
+    color: var(--text-muted);
+    margin-bottom: 25px;
+}
+
+.social-links {
+    margin-bottom: 30px;
+}
+
+.social-links a {
+    color: var(--metallic-gray);
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: all 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--secondary-green);
+    transform: translateY(-3px);
+}
+
+/* BUTTON CTA */
+.btn-cta {
+    display: inline-block;
+    background: linear-gradient(45deg, var(--primary-green), var(--secondary-green));
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 15px rgba(60, 179, 113, 0.4);
+}
+
+.btn-cta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(60, 179, 113, 0.6);
+}
+
+/* MAIN WRAPPER */
+.main-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* CONTENT BOX GENERIC */
+.content-box {
+    background-color: var(--box-bg);
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    border-left: 5px solid var(--primary-green);
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 15px;
+}
+
+.section-title i {
+    font-size: 1.8rem;
+    color: var(--secondary-green);
+    margin-right: 15px;
+}
+
+.section-title h2 {
+    font-size: 1.8rem;
+    color: var(--metallic-gray);
+}
+
+/* SKILLS STYLES */
+.skills-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.skill-category h3 {
+    color: var(--secondary-green);
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tags span {
+    background-color: rgba(0, 128, 128, 0.2);
+    color: var(--metallic-gray);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid var(--primary-green);
+    transition: background 0.3s;
+}
+
+.skill-tags span:hover {
+    background-color: var(--primary-green);
+    color: #fff;
+}
+
+/* TIMELINE (EXPERIENCE & EDUCATION) */
+.timeline {
+    position: relative;
+    border-left: 3px solid var(--primary-green);
+    padding-left: 30px;
+    margin-left: 10px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -39px;
+    top: 5px;
+    width: 15px;
+    height: 15px;
+    background-color: var(--secondary-green);
+    border-radius: 50%;
+    border: 3px solid var(--box-bg);
+}
+
+.timeline-date {
+    font-size: 0.9rem;
+    color: var(--secondary-green);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.timeline-content h3 {
+    color: var(--metallic-gray);
+    font-size: 1.2rem;
+}
+
+.timeline-content h4 {
+    color: var(--text-muted);
+    font-size: 1rem;
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+
+/* BUSINESS/SERVICES GRID */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.service-card {
+    background-color: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s, background 0.3s;
+    border: 1px solid transparent;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    background-color: rgba(255,255,255,0.1);
+    border-color: var(--secondary-green);
+}
+
+.service-card i {
+    font-size: 2rem;
+    color: var(--secondary-green);
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-size: 1.1rem;
+    color: var(--metallic-gray);
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+/* CONTACT FORM */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.contact-item i {
+    width: 30px;
+    color: var(--secondary-green);
+    font-size: 1.2rem;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background-color: rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    color: white;
+    font-family: inherit;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    outline: none;
+    border-color: var(--secondary-green);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: var(--dark-bg);
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* ANIMATION CLASSES */
+.fade-in-element {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-element.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .nav-links { display: none; } /* Sederhana: sembunyikan menu di mobile */
+    .skills-container, .contact-container, .services-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-section h1 { font-size: 2rem; }
+}
+/* --- Penyesuaian Bagian 'Tentang Saya' --- */
+
+/* 1. Mengubah .about-content menjadi Flex Container */
+.about-content {
+  display: flex;
+  align-items: flex-start; /* Foto dan teks rata di atas */
+  gap: 30px; /* Jarak antara foto dan teks */
+}
+
+/* 2. Styling untuk Kolom Foto */
+.about-photo {
+  flex-basis: 250px; /* Menetapkan lebar kolom foto 250px */
+  flex-shrink: 0;   /* Mencegah foto agar tidak 'gepeng' (menyusut) */
+}
+
+.about-photo img {
+  width: 100%; /* Membuat foto mengisi penuh kolomnya */
+  height: auto; /* Menjaga rasio aspek */
+  border-radius: 10px; /* Membuat sudut melengkung */
+  
+  /* Opsional: Sesuaikan warna border ini agar cocok dengan tema Anda */
+  /* Saya ambil warna dari box di screenshot Anda */
+  border: 3px solid rgba(0, 255, 179, 0.3); 
+}
+
+/* 3. Styling untuk Kolom Teks */
+.about-description {
+  flex-grow: 1; /* Membuat kolom teks mengisi sisa ruang */
+}
+
+/* 4. [PENTING] Membuatnya Responsif di HP */
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column; /* Menumpuk foto dan teks secara vertikal */
+    align-items: center; /* Memusatkan foto di tengah */
+  }
+
+  .about-photo {
+    flex-basis: auto; /* Reset lebar kolom */
+    width: 60%; /* Lebar foto di layar HP */
+    max-width: 250px; /* Batas maksimum agar tidak terlalu besar */
+    margin-bottom: 20px; /* Memberi jarak ke teks di bawahnya */
+  }
+
+  .about-description {
+    /* Opsional: Membuat teks rata tengah di HP agar serasi */
+    text-align: center;
+  }
+}
+/* --- TAMBAHAN CSS UNTUK PORTOFOLIO --- */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.portfolio-card {
+    background: #2a2a2a; /* Sesuaikan jika background Anda berbeda */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+    border: 1px solid #333;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+    border-color: #00ff88; /* Warna hijau khas Anda */
+}
+
+/* --- PERBAIKAN TAMPILAN GAMBAR PORTOFOLIO --- */
+
+.portfolio-image {
+    width: 100%;
+    /* Kita perbesar tingginya agar gambar terlihat lebih jelas */
+    height: 250px; 
+    overflow: hidden;
+    /* Tambahkan background gelap agar menyatu jika ada sisa ruang */
+    background: #1a1a1a; 
+    /* Gunakan flexbox untuk memposisikan gambar */
+    display: flex;
+    align-items: flex-start; /* Gambar dimulai dari atas */
+    justify-content: center;
+}
+
+.portfolio-image img {
+    /* Ubah width menjadi auto agar aspek rasio terjaga */
+    width: auto; 
+    /* Tinggi maksimal 100% dari wadahnya */
+    height: 100%; 
+    /* KUNCI PERBAIKAN: Gunakan 'contain' */
+    /* 'contain' memaksa seluruh gambar masuk ke dalam kotak tanpa terpotong */
+    object-fit: contain;
+    
+    /* Kita nonaktifkan efek zoom saat hover karena tidak cocok untuk mode 'contain' */
+    /* transition: transform 0.3s ease; */ 
+}
+
+/* Kita nonaktifkan efek zoom pada gambar saat kartu disorot */
+.portfolio-card:hover .portfolio-image img {
+    transform: none; 
+}
+
+.portfolio-card:hover .portfolio-image img {
+    transform: scale(1.05);
+}
+
+.portfolio-content {
+    padding: 1.5rem;
+}
+
+.portfolio-content h3 {
+    margin-bottom: 0.5rem;
+    color: #fff;
+    font-size: 1.3rem;
+}
+
+.badge {
+    background-color: rgba(0, 255, 136, 0.1);
+    color: #00ff88;
+    padding: 4px 10px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.portfolio-content p {
+    color: #ccc;
+    font-size: 0.95rem;
+    margin: 0.5rem 0 1.5rem 0;
+    line-height: 1.6;
+}
+
+.btn-cta.small {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    background: #00ff88; /* Hijau Tombol */
+    color: #111;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-cta.small:hover {
+    background: #00cc6a;
+    transform: scale(1.05);
+}
